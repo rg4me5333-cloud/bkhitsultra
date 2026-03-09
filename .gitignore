@@ -1,1 +1,8 @@
+# Abaikan file koneksi database
+koneksi.php
 
+# Abaikan folder library dan file sampah
+/vendor/
+*.log
+.DS_Store
+Thumbs.db
